@@ -24,8 +24,4 @@ Use the store build to try Notion sync. An unpacked copy needs its Chrome redire
 - **OAuth exchange.** A Cloudflare Worker exchanges the authorization code with Notion. The extension stores the resulting access token locally and sends selected tasks directly to the Notion API.
 - **Duplicate detection.** The extension remembers task IDs after successful Notion writes and skips those IDs on later sends.
 
-[Study notes and interview questions](docs/STUDY_NOTES.md) · [Privacy policy](privacy-policy.md)
-
-## What the AI got wrong
-
-TODO: Add a verified example from this project's history.
+[Privacy policy](privacy-policy.md)
