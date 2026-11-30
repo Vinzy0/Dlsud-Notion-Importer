@@ -1,5 +1,7 @@
 # UDScraper
 
+<img src="docs/banner.svg" width="100%" alt="UDScraper is a Chrome extension that reads DLSU-D LMS tasks and syncs them to a Notion database, skipping duplicates.">
+
 UDScraper is a Chrome extension that reads assignments from the DLSU-D learning management system (LMS) and syncs selected tasks to a Notion database.
 
 I built UDScraper solo, including the LMS scraper, Chrome popup, Notion sync, Cloudflare Worker, OAuth flow, and duplicate detection.

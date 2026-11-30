@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">Due dates, straight to Notion.</title>
+  <desc id="d">UDScraper is a Chrome extension that reads DLSU-D LMS tasks and syncs them to a Notion database, skipping duplicates. The task rows are illustrative.</desc>
+  <rect width="1280" height="360" rx="24" fill="#141417"/>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="58" y="122" fill="#ECEBE8" font-size="62" font-weight="600" letter-spacing="-2">Due dates,</text>
+    <text x="58" y="190" fill="#F2CDB2" font-size="62" font-weight="600" letter-spacing="-2">straight to Notion.</text>
+    <text x="61" y="242" fill="#CFCFCB" font-size="22">A Chrome extension that syncs DLSU-D LMS tasks.</text>
+    <path d="M61 272H650" stroke="#2A2A2E"/>
+    <text x="61" y="308" fill="#9A9A9A" font-size="17" xml:space="preserve">On the Chrome Web Store<tspan fill="#F2CDB2">   ·   </tspan>Cloudflare Workers<tspan fill="#F2CDB2">   ·   </tspan>Notion API</text>
+    <g transform="translate(760 43)">
+      <rect width="460" height="274" rx="18" fill="#1C1C20"/>
+      <text x="24" y="38" fill="#9A9A9A" font-size="14">LMS</text>
+      <text x="270" y="38" fill="#9A9A9A" font-size="14">Notion</text>
+      <g fill="#26262B">
+        <rect x="24" y="54" width="166" height="44" rx="12"/><rect x="24" y="106" width="166" height="44" rx="12"/><rect x="24" y="158" width="166" height="44" rx="12"/>
+        <rect x="270" y="54" width="166" height="44" rx="12"/><rect x="270" y="106" width="166" height="44" rx="12"/><rect x="270" y="158" width="166" height="44" rx="12"/>
+      </g>
+      <g fill="#3A3A40">
+        <rect x="38" y="72" width="84" height="8" rx="4"/><rect x="38" y="124" width="70" height="8" rx="4"/><rect x="38" y="176" width="92" height="8" rx="4"/>
+        <rect x="312" y="72" width="84" height="8" rx="4"/><rect x="312" y="124" width="70" height="8" rx="4"/><rect x="312" y="176" width="92" height="8" rx="4"/>
+      </g>
+      <g font-size="11" font-weight="600" fill="#1A1A1A">
+        <rect x="136" y="66" width="40" height="20" rx="6" fill="#EEDC9A"/><text x="144" y="80">Due</text>
+        <rect x="136" y="118" width="40" height="20" rx="6" fill="#EEDC9A"/><text x="144" y="132">Due</text>
+      </g>
+      <g fill="#C3DDBF"><circle cx="294" cy="76" r="9"/><circle cx="294" cy="128" r="9"/><circle cx="294" cy="180" r="9"/></g>
+      <g stroke="#1A1A1A" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M290 76l3 3 5-6M290 128l3 3 5-6M290 180l3 3 5-6"/></g>
+      <circle cx="230" cy="128" r="20" fill="#F2CDB2"/>
+      <path d="M220 128H239M233 121l7 7-7 7" stroke="#1A1A1A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="30" cy="242" r="4" fill="#C3DDBF"/>
+      <text x="42" y="247" fill="#9A9A9A" font-size="14">Duplicates skipped</text>
+    </g>
+  </g>
+</svg>
